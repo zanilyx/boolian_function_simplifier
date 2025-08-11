@@ -1,0 +1,8 @@
+# Boolean Function Simplifier Requirements
+# Python 3.6+ required
+
+# Core dependencies (usually included with Python)
+# tkinter - GUI framework (built-in)
+# itertools - Iteration utilities (built-in)
+
+# No external packages required - uses only Python standard library
